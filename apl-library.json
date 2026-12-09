@@ -1,20 +1,20 @@
 {
-  "name": "esp_pylib",
-  "package": "esp-pylib",
-  "version": "1.0.0",
-  "title": "مكتبة esp_pylib — مكتبة esp_pylib للغة APL للغة APL",
-  "description": "مكتبة esp_pylib للغة APL. كلمات عربية للغة APL تلف حزمة esp_pylib.",
-  "entry": "esp_pylib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "esp-pylib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "esp_pylib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-esp_pylib"
+ "name": "esp_pylib",
+ "package": "esp-pylib",
+ "version": "1.0.0",
+ "title": "مكتبة esp_pylib للغة APL",
+ "description": "مكتبة esp_pylib للغة APL. كلمات عربية للغة APL تلف حزمة esp_pylib.",
+ "entry": "esp_pylib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "esp-pylib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "esp_pylib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-esp_pylib"
 }
