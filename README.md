@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة esp_pylib للغة APL
 
 مكتبة esp_pylib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `esp_pylib`.
